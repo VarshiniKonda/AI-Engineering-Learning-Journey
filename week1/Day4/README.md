@@ -49,14 +49,6 @@ This exercise makes actual API requests to Gemini.
 - python-dotenv
 - JSON
 
-## Installation
-
-Install the required packages:
-
-```bash
-pip install google-genai python-dotenv
-```
-
 ## API Key Setup
 
 1. Create a Gemini API key using Google AI Studio.
