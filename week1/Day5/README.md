@@ -32,18 +32,6 @@ I practiced these concepts using the Google Gemini API.
 - Google Gen AI SDK
 - python-dotenv
 
-## Setup
-
-Install dependencies:
-
-```bash
-pip install google-genai python-dotenv
-```
-
-Use the API key stored in `week1/Day4/.env`.
-
-Never upload API keys to GitHub.
-
 ## Run Programs
 
 ```bash
