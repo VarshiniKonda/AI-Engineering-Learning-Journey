@@ -36,13 +36,6 @@ Built a simple AI chatbot using Streamlit and Google Gemini API.
 - FAQ applications
 - Interactive learning assistants
 
-## How to Run
-
-```bash
-pip install streamlit
-streamlit run app.py
-```
-
 ## Learning Outcome
 
 Learned how to connect a Python application with an AI model and build a simple interactive chatbot interface.
