@@ -22,24 +22,9 @@ Today I learned about LLM decoding strategies and how they influence text genera
 - Avoids repeating some computations during text generation.
 - Helps improve generation efficiency.
 
-## Files
-
-- `temperature_demo.py` - Compares Gemini responses using different temperature values.
-- `top_p_demo.py` - Compares Gemini responses using different top-p values.
-- `kv_cache_demo.py` - Demonstrates the basic KV Cache concept using Python.
-
 ## Technologies Used
 
 - Python
 - Google Gemini API
 - Google GenAI SDK
 - python-dotenv
-
-## How to Run
-
-Run each file from the Day9 folder:
-
-```bash
-python temperature_demo.py
-python top_p_demo.py
-python kv_cache_demo.py
